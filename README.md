@@ -98,6 +98,10 @@ Add the following to your pom.xml to use this artifact, replacing `x.y.z` with t
 
 # News and noteworthy
 
+v3.1.3 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CFatturaPaVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-fatturapa-version.properties`
+
 v3.1.2 - 2026-11-24
 * Added support for fatturaPA 1.2.4 (valid from 2027-01-11) via the new class `FatturaPA124Marshaller`; the generated types are prefixed with "FPA124".
   The XML Schema is `Schema_VFPA12_v1.2.4.xsd` - the separately published `Schema_VFPR12_v1.2.4.xsd` for the "Fattura Ordinaria" is byte-identical.
